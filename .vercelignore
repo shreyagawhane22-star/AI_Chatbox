@@ -1,0 +1,10 @@
+app.py
+chatbot.py
+config.py
+chat_logs.txt
+SmartAssistAI.spec
+build/
+dist/
+.venv/
+__pycache__/
+*.pyc
